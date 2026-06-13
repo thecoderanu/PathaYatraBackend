@@ -1,0 +1,26 @@
+[
+  {
+    "username": "normaluser",
+    "passwordHash": "$2b$10$/NoO.vhzDP3fRvFy/FnQB.ojdRvhKogIUn//Wiace6x89qXLN.1d.",
+    "mobile": "9000000001",
+    "role": "user"
+  },
+  {
+    "username": "agentuser",
+    "passwordHash": "$2b$10$TKaUhWTeF3LNciWPckSbIefHar3dwEOBxCs1Kj.OOakdIBRJjFEpa",
+    "mobile": "9000000002",
+    "role": "agent"
+  },
+  {
+    "username": "adminuser",
+    "passwordHash": "$2b$10$flL9IKoeIW8y4JBXXekwAuKYdvufbZUlKNSSCJCiJ2xp7eN80Fiii",
+    "mobile": "9000000003",
+    "role": "agent"
+  },
+  {
+    "username": "prodcheckuser",
+    "passwordHash": "$2b$10$AwknsLJ1COr6Uea6Qtxs5.ZEB08xvIrApgfCAesac.m71I3R3GfcC",
+    "mobile": "9876543210",
+    "role": "user"
+  }
+]

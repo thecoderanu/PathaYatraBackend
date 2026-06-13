@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: pathayatra-backend
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GOOGLE_DRIVE_BLOGS_WEBHOOK_URL
+        scope: build,runtime
+      - key: GOOGLE_DRIVE_FEEDBACK_WEBHOOK_URL
+        scope: build,runtime
+      - key: GOOGLE_DRIVE_SUBSCRIPTION_WEBHOOK_URL
+        scope: build,runtime
